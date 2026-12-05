@@ -82,3 +82,6 @@
 
 [color my tree](https://colormytree.me/2026/01JEHWR905JRSPMPASBXHH5AN6)
 
+<img width="1773" height="73" alt="image" src="https://github.com/user-attachments/assets/d64afb22-ba53-45d4-a7f1-25fa81ad5750" /> 390th most followed github accounts ahahahahahaaaaaaaaaa
+
+
